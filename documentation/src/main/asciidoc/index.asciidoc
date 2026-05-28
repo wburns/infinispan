@@ -21,16 +21,17 @@ Visit link:https://infinispan.org/documentation[infinispan.org/documentation] fo
 [discrete]
 == Deploying and operating {brandname} clusters
 
-Plan, configure, deploy, and manage {brandname} clusters.
+Plan, configure, deploy, and manage Infinispan clusters.
 
 [unstyled]
-* link:titles/server/server.html[{brandname} Server Guide]
-* link:titles/container_image/container_image.html[{brandname} Server Container Image Guide]
+* link:titles/server/server.html[Infinispan Server Guide]
+* link:titles/container_image/container_image.html[Infinispan Server Container Image Guide]
 * link:titles/cli/cli.html[Using the Command Line Interface (CLI)]
 * link:titles/rest/rest.html[Using the REST API]
 * link:titles/security/security.html[Security guide]
 * link:titles/tuning/tuning.html[Performance considerations and tuning guidelines]
-* link:titles/upgrading/upgrading.html[Upgrading {brandname} deployments]
+* link:titles/troubleshooting/troubleshooting.html[Troubleshooting Infinispan]
+* link:titles/upgrading/upgrading.html[Upgrading Infinispan deployments]
 
 [discrete]
 == Developing applications with Infinispan
